@@ -1,0 +1,21 @@
+{
+  "id": "m2", "act": 1, "title": "Legile materiei", "envelope": "vulpea", "requires": ["m1"],
+  "intro": "m2", "outro": "m2-out", "grants": ["materie"],
+  "stages": [{
+    "id": "ordine",
+    "prompt": "Așezați obiectele pe urmele din praf, apoi arătați-mi ordinea, de la soare spre lună.",
+    "answer": { "type": "sequence", "value": ["cana", "carte", "fruct", "lingura", "cheie"], "options": [
+      { "id": "lingura", "label": "Lingură", "glyph": "lingura" }, { "id": "carte", "label": "Carte", "glyph": "carte" },
+      { "id": "cheie", "label": "Cheie", "glyph": "cheie" }, { "id": "cana", "label": "Cană", "glyph": "cana" },
+      { "id": "fruct", "label": "Fruct", "glyph": "fruct" } ] },
+    "feedback": {
+      "default": "Una dintre legi se supără. Citiți-le pe rând, cu voce tare, și arătați cu degetul obiectul despre care vorbește fiecare.",
+      "near": { "cana,carte,fruct,cheie,lingura": "Aproape. Mai uitați-vă o dată la legea despre ce deschide și ce se citește.", "cheie,lingura,fruct,carte,cana": "Ordinea e bună, dar privită din partea cealaltă. Unde e soarele desenat pe masă?" }
+    },
+    "hints": [
+      "Luați obiectele în mână. Care e din metal? Care a crescut? Care e gol? Legile vorbesc despre ce sunt, nu despre cum se numesc.",
+      "Fructul stă la mijloc. Cele două obiecte de metal stau împreună în partea lunii. Cana nu se atinge de fruct.",
+      "De la soare spre lună: CANĂ, CARTE, FRUCT, LINGURĂ, CHEIE."
+    ]
+  }]
+}

@@ -1,0 +1,59 @@
+{
+  "voices": {
+    "nera": { "name": "Nera", "rate": 0.9, "pitch": 1.0 },
+    "ecou": { "name": "Ecoul", "rate": 0.84, "pitch": 0.72 }
+  },
+  "lines": {
+    "intro": { "voice": "nera", "sound": "semnal", "text": "Dragii mei, v-am auzit deschizând cutia. Sunt Nera. De ieri, în casa mea lipsește o cameră, și nimeni nu-și mai amintește cum se intra în ea. Am împrăștiat prin casa voastră nouă plicuri. Deschideți-le numai pe cele pe care vi le cer eu. Și stați aproape unii de alții. Se aude mai bine." },
+    "m1": { "voice": "nera", "sound": "semnal", "text": "Mi-am desenat chipul așa cum îl știu. Apa din fața mea îl desenează altfel. Până ieri credeam că apa greșește." },
+    "m1-out": { "voice": "nera", "sound": "deschis", "text": "Spirala! Da. Acolo era. Zidul s-a închis peste ea ca o pleoapă. Păstrați rama. E tot ce a rămas din fereastră." },
+    "m2": { "voice": "nera", "text": "Pe masa din bucătărie au rămas cinci urme în praf. Știu sigur că v-ați așezat cândva aici, toți trei odată. De pași îmi amintesc mereu. De lucruri, mai puțin. Mi le puneți la loc?" },
+    "m2-out": { "voice": "nera", "sound": "deschis", "text": "Asta e. Lucrurile și-au regăsit greutatea. Acum puteți rupe micul sigiliu rotund din plic și puteți lua MATERIE. Țineți-l aproape." },
+    "m3": { "voice": "nera", "sound": "ecou", "text": "Am găsit planul unui coridor. N-am mers niciodată pe el, deși îi cunosc fiecare scândură. Cineva merge acolo acum. Îl aud și la un capăt, și la celălalt, în același timp." },
+    "m3-out": { "voice": "ecou", "sound": "ecou", "text": "Prag. Prag. Ați trecut pragul. Pragul. Nu o ascultați numai pe ea. Pe ea." },
+    "m4": { "voice": "nera", "text": "Trei dimineți... nu. O dimineață, un prânz și o seară. Aceeași cameră, aceeași zi. Cineva a umblat în amintirea mea și a schimbat câte un lucru în fiecare imagine." },
+    "m4-out": { "voice": "nera", "sound": "deschis", "text": "Frunze. Cine fură o cameră și lasă în urmă frunze? Un hoț nu face daruri. Luați sigiliul MEMORIE și păstrați cele trei imagini. Am senzația că mai au ceva de spus." },
+    "m5": { "voice": "nera", "text": "Între mine și camera pierdută era un pod. S-a rupt în douăsprezece bucăți. Mă doare când îl aud scârțâind, dar nu știu unde." },
+    "m5-out": { "voice": "ecou", "sound": "ecou", "text": "Acasă. Acasă. Voi ați citit. Citit. Eu nu știu alt cuvânt care să doară atât. Atât." },
+    "m6": { "voice": "nera", "sound": "ploaie", "text": "Ascultați: așa se aude camera care nu mai e. Plouă în ea și un ceas bate. Trei obiecte de acolo și-au pierdut numele. Dacă le numiți, poate vă arată și vouă ce văd ele." },
+    "m6-out": { "voice": "nera", "sound": "deschis", "text": "Doi ochi. Așa le spuneam ferestrelor acelei camere, când eram singuri. Ferestrele sunt ochi, să știți. Luați sigiliul REFLEXIE." },
+    "m7": { "voice": "nera", "sound": "batai", "text": "Când bate vântul, scara mea bate și ea. Numără. Nu știu ce numără, dar de fiecare dată se face mai scurtă." },
+    "m7-out": { "voice": "nera", "sound": "deschis", "text": "Tei. Teiul de la fereastră! Iarna îi cădeau frunzele și cineva plângea după ele. Nu eu. Cineva de lângă mine." },
+    "m8": { "voice": "nera", "sound": "semnaturi", "text": "Au sosit patru scrisori cu numele meu. Una singură e de la mine. V-am spus în prima seară cum semnez și ce vă promit." },
+    "m8-mid": { "voice": "ecou", "sound": "ecou", "text": "M-ați prins. Prins. Nu voiam să mint. Să mint. Singur, niciun cuvânt al meu nu se înțelege. Strângeți-mi vorbele una peste alta. Alta. Și uitați-vă prin ele la lumină." },
+    "m8-out": { "voice": "ecou", "sound": "ecou", "text": "Eu sunt camera. Camera. Nu m-a furat nimeni. Copilul care dormea aici a crescut, a plecat, iar ușa nu s-a mai deschis. Într-o cameră goală, orice vorbă se întoarce. Așa am învățat să vorbesc: întorcând vocea ei. Eu am șters frunzele de pe geam. Voiam să vedeți că e iarnă la mine. Apoi le-am pus la loc, pe unde am putut." },
+    "m9": { "voice": "nera", "text": "Deci el era. L-am auzit atâția ani și am crezut că e cineva care mă îngână. Ajutați-mă să-i refac fereastra. Aveți deja toate bucățile: unele erau în plicuri, unele le țineți de la început. Iar la sfârșit veți ști și cine sunt eu." },
+    "m9-mid": { "voice": "nera", "sound": "deschis", "text": "Văd teiul. Văd! Acum priviți și voi prin fereastră, nu doar la ea. Rama știe unde să se uite, iar cele trei sigilii știu încotro să o întoarceți." },
+    "m9-out": { "voice": "nera", "sound": "revelatie", "text": "Da. Sunt casa. De asta vă știu pașii și nu v-am văzut niciodată fețele întregi, doar urmele de pe geam. De asta n-am putut pleca. V-am chemat cu singurele cuvinte pe care le am: pragul, scara, ferestrele. Iar Ecoul e camera mea. O parte din mine pe care am uitat-o. Nu el a dispărut. Eu am încetat să-l aud." },
+    "timp": { "voice": "nera", "text": "Ați auzit? Ceasul din hol s-a oprit. Nu e nimic pierdut: în casa mea, când un ceas se oprește, clipa rămâne deschisă. Mergeți mai departe. Vă aștept." },
+    "alegere": { "voice": "nera", "text": "Fereastra e întreagă și cineva trebuie să hotărască. Camera se poate întoarce la locul ei și nu va mai fi niciodată goală. Sau fereastra poate rămâne deschisă, iar camera poate porni prin lume, la alte familii. Amândoi vrem ce alegeți voi. Dar știți regula: nicio ușă nu se deschide până când toți trei nu spuneți da." },
+    "final-acasa": { "voice": "nera", "sound": "acasa", "text": "Auziți? Nimic. Nicio vorbă nu se mai întoarce. O cameră în care e cineva nu are ecou. {ecou} a tăcut, pentru că acum are cine să-i răspundă. Pe geam, dinăuntru, e iar un copac, și are toate frunzele. Când treceți pragul casei voastre, puneți o clipă palma pe zid. Așa ne spunem noi bună seara." },
+    "final-drum": { "voice": "ecou", "sound": "drum", "text": "Fereastra e deschisă și miroase a tei. {ecou} vorbește acum cu vocea lui, fără să mai repete pe nimeni. Plec. Mă opresc în fiecare casă în care trei oameni spun da în același timp. Dacă într-o seară auziți ploaie într-un loc în care n-ar trebui să fie nimic, nu vă speriați. Sunt eu. V-am adus frunze." },
+    "epilog": { "voice": "nera", "sound": "batai", "text": "Încă ceva. Sub scara mea, unde n-a fost niciodată decât praf, a început să crească iarbă. Și cineva a aprins acolo o lumină. Dar asta e altă scrisoare." }
+  },
+  "choice": {
+    "after": "m8",
+    "flag": "raspuns",
+    "prompt": "Ecoul tace și așteaptă. Ce îi răspundeți?",
+    "options": [
+      { "id": "aici", "label": "„Te auzim. Suntem aici.”", "reply": "Aici. Aici. Nimeni nu mi-a mai spus cuvântul ăsta. Mulțumesc că nu-l lăsați să se întoarcă singur." },
+      { "id": "dece", "label": "„De ce nu ai spus de la început?”", "reply": "Început. Am spus. Am spus mereu. Dar cine ascultă un ecou crede că se aude pe sine." }
+    ]
+  },
+  "endings": {
+    "acasa": {
+      "option": "Camera se întoarce acasă",
+      "promise": "Zidul se deschide la loc. Camera rămâne cu Nera, iar Ecoul nu va mai trebui să repete nimic.",
+      "line": "final-acasa",
+      "ritual": "Deschideți acum foaia sigilată și scrieți-vă numele. Apoi întoarceți fereastra refăcută. Pe spate, fiecare desenează un lucru pe care l-ar pune în cameră. Lipiți-o undeva unde o vedeți zilnic.",
+      "echo": { "aici": "I-ați spus că sunteți aici. Camera ține minte.", "dece": "L-ați întrebat de ce. Acum nu mai are nevoie să explice." }
+    },
+    "drum": {
+      "option": "Fereastra rămâne deschisă",
+      "promise": "Camera pornește în călătorie. Ecoul capătă o voce a lui, iar Nera va primi vești prin fereastră.",
+      "line": "final-drum",
+      "ritual": "Deschideți acum foaia sigilată și scrieți-vă numele. Apoi luați sămânța de hârtie din ultimul plic. Fiecare scrie pe ea un cuvânt pentru următoarea familie. Ascundeți-o într-o carte pe care o veți împrumuta cuiva.",
+      "echo": { "aici": "I-ați spus că sunteți aici. Va spune asta și altora.", "dece": "L-ați întrebat de ce. De acum va spune totul de la început." }
+    }
+  }
+}

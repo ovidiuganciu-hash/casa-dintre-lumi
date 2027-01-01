@@ -1,0 +1,57 @@
+﻿Cod;Componentă;Ambalat în;Cantitate;Lățime mm;Înălțime mm;Material și gramaj;Tipar;Tăiere;Pliere;Montaj / observații;Timp estimat min (ipoteză);Fișier
+scrisoare;Prima scrisoare;cutie;1;190;277;hârtie vergé crem 120 g/m²;4+0, bleed 3 mm;ghilotină;1 big;Se împăturește o dată. Se pune deasupra tuturor pieselor.;0.25;print-files/scrisoare.pdf
+capac;Panoul din capac;cutie;1;190;190;carton mat 300 g/m², lipit în interiorul capacului;4+0, bleed 3 mm;ghilotină;nu;Se lipește centrat în capac. Familia îl vede de la prima deschidere, fără nicio explicație.;0.25;print-files/capac.pdf
+start;Ghidul de început;cutie;1;190;277;hârtie offset 120 g/m²;4+0, bleed 3 mm;ghilotină;1 big;Nu conține niciun răspuns.;0.25;print-files/start.pdf
+amplasare;Ghidul de amplasare;cutie;1;190;277;hârtie offset 120 g/m²;4+0, bleed 3 mm;ghilotină;1 big;Fără soluții. Persoana care așază plicurile poate juca.;0.25;print-files/amplasare.pdf
+casa-lac;Casa și lacul;Bufnița;1;190;277;hârtie mată 170 g/m²;4+0, bleed 3 mm;ghilotină;1 big;;0.25;print-files/casa-lac.pdf
+rama;Rama ferestrei;Bufnița;1;165;165;carton mat 350 g/m²;4+0, bleed 3 mm;ștanță contur + 3 deschideri;nu;Se decupează conturul și cele trei deschideri. Nu se explică rostul ei.;1;print-files/rama.pdf
+masa;Masa cu praf;Vulpea;1;277;190;hârtie mată 170 g/m²;4+0, bleed 3 mm;ghilotină;1 big;"Cercurile sunt identice intenționat; forma lor nu ajută.";0.25;print-files/masa.pdf
+obiect-cana;Cană goală;Vulpea;1;54;76;carton mat 300 g/m²;4+0, bleed 3 mm;ghilotină;nu;Înlocuiește obiectul real dacă nu îl aveți.;0.25;print-files/obiect-cana.pdf
+obiect-carte;Carte;Vulpea;1;54;76;carton mat 300 g/m²;4+0, bleed 3 mm;ghilotină;nu;Înlocuiește obiectul real dacă nu îl aveți.;0.25;print-files/obiect-carte.pdf
+obiect-fruct;Fruct;Vulpea;1;54;76;carton mat 300 g/m²;4+0, bleed 3 mm;ghilotină;nu;Înlocuiește obiectul real dacă nu îl aveți.;0.25;print-files/obiect-fruct.pdf
+obiect-lingura;Lingură;Vulpea;1;54;76;carton mat 300 g/m²;4+0, bleed 3 mm;ghilotină;nu;Înlocuiește obiectul real dacă nu îl aveți.;0.25;print-files/obiect-lingura.pdf
+obiect-cheie;Cheie;Vulpea;1;54;76;carton mat 300 g/m²;4+0, bleed 3 mm;ghilotină;nu;Înlocuiește obiectul real dacă nu îl aveți.;0.25;print-files/obiect-cheie.pdf
+legi;Legile materiei;Vulpea;1;100;138;carton mat 300 g/m²;4+0, bleed 3 mm;ghilotină;nu;;0.25;print-files/legi.pdf
+sigiliu-materie;Sigiliul MATERIE;Vulpea;1;64;128;carton mat 300 g/m²;4+0, bleed 3 mm;ghilotină;1 big;Se împăturește cu fața albastră în afară și se închide cu eticheta rotundă.;0.25;print-files/sigiliu-materie.pdf
+harta;Planul coridorului;Ariciul;1;190;190;hârtie mată 170 g/m²;4+0, bleed 3 mm;ghilotină;1 big;;0.25;print-files/harta.pdf
+dictionar;Dicționarul rupt;Ariciul;1;92;124;carton mat 300 g/m²;4+0, bleed 3 mm;ghilotină;nu;Ruptura este desenată. Nu se taie pe ea.;0.25;print-files/dictionar.pdf
+pasi;Șirul pașilor;Ariciul;1;186;26;carton mat 300 g/m²;4+0, bleed 3 mm;ghilotină;nu;;0.25;print-files/pasi.pdf
+calator;Jetonul călătorului;Ariciul;1;24;24;carton 1,5 mm;4+0, bleed 3 mm;ștanță rotundă;nu;;0.25;print-files/calator.pdf
+camera-dimineata;Camera, dimineața;Cerbul;1;180;122;hârtie mată 200 g/m²;4+0, bleed 3 mm;ghilotină;nu;;0.25;print-files/camera-dimineata.pdf
+camera-pranz;Camera, la prânz;Cerbul;1;180;122;hârtie mată 200 g/m²;4+0, bleed 3 mm;ghilotină;nu;;0.25;print-files/camera-pranz.pdf
+camera-seara;Camera, seara;Cerbul;1;180;122;hârtie mată 200 g/m²;4+0, bleed 3 mm;ghilotină;nu;;0.25;print-files/camera-seara.pdf
+nota-memorie;Ce are voie timpul;Cerbul;1;100;124;carton mat 300 g/m²;4+0, bleed 3 mm;ghilotină;nu;;0.25;print-files/nota-memorie.pdf
+sigiliu-memorie;Sigiliul MEMORIE;Cerbul;1;64;128;carton mat 300 g/m²;4+0, bleed 3 mm;ghilotină;1 big;Se împăturește cu fața albastră în afară și se închide cu eticheta rotundă.;0.25;print-files/sigiliu-memorie.pdf
+pod;Podul rupt (12 bucăți);Pisica;1;200;130;carton mat 300 g/m²;4+0, bleed 3 mm;ștanță, 12 bucăți;nu;12 bucăți. La producție se ștanțează din planșa întreagă, apoi se amestecă.;2.5;print-files/pod.pdf
+nota-pod;Podul dintre lumi;Pisica;1;84;92;carton mat 300 g/m²;4+0, bleed 3 mm;ghilotină;nu;;0.25;print-files/nota-pod.pdf
+ghicitori;Trei obiecte fără nume;Broasca;1;120;138;carton mat 300 g/m²;4+0, bleed 3 mm;ghilotină;nu;;0.25;print-files/ghicitori.pdf
+martori;Ce țin minte obiectele;Broasca;1;92;138;carton mat 300 g/m²;4+0, bleed 3 mm;ghilotină;nu;;0.25;print-files/martori.pdf
+fasie-1;Fâșia orelor 1–4;Broasca;1;186;32;carton mat 300 g/m²;4+0, bleed 3 mm;ghilotină;nu;Marginea de jos se taie exact pe linie: taie literele la jumătate.;0.25;print-files/fasie-1.pdf
+fasie-2;Fâșia orelor 5–8;Broasca;1;186;32;carton mat 300 g/m²;4+0, bleed 3 mm;ghilotină;nu;Marginea de jos se taie exact pe linie: taie literele la jumătate.;0.25;print-files/fasie-2.pdf
+fasie-3;Fâșia orelor 9–12;Broasca;1;186;32;carton mat 300 g/m²;4+0, bleed 3 mm;ghilotină;nu;Marginea de jos se taie exact pe linie: taie literele la jumătate.;0.25;print-files/fasie-3.pdf
+sigiliu-reflexie;Sigiliul REFLEXIE;Broasca;1;64;128;carton mat 300 g/m²;4+0, bleed 3 mm;ghilotină;1 big;Se împăturește cu fața albastră în afară și se închide cu eticheta rotundă.;0.25;print-files/sigiliu-reflexie.pdf
+scara;Scara;Liliacul;1;120;198;hârtie mată 120 g/m²;4+0, bleed 3 mm;ghilotină;10 biguri egale;Toate cele zece linii sunt bigate la fel, ca să nu trădeze soluția.;1;print-files/scara.pdf
+nota-scara;Când bate vântul;Liliacul;1;66;150;carton mat 300 g/m²;4+0, bleed 3 mm;ghilotină;nu;;0.25;print-files/nota-scara.pdf
+mesaj-pana;Scrisoarea cu pană;Ursul;1;190;208;hârtie offset 80 g/m² (translucidă la lumină);4+0, bleed 3 mm;ghilotină;1 big;Obligatoriu hârtie subțire, 80 g/m². Cartonul nu lasă lumina să treacă.;0.25;print-files/mesaj-pana.pdf
+mesaj-felinar;Scrisoarea cu felinar;Ursul;1;190;208;hârtie offset 80 g/m² (translucidă la lumină);4+0, bleed 3 mm;ghilotină;1 big;Obligatoriu hârtie subțire, 80 g/m². Cartonul nu lasă lumina să treacă.;0.25;print-files/mesaj-felinar.pdf
+mesaj-ancora;Scrisoarea cu ancoră;Ursul;1;190;208;hârtie offset 80 g/m² (translucidă la lumină);4+0, bleed 3 mm;ghilotină;1 big;Obligatoriu hârtie subțire, 80 g/m². Cartonul nu lasă lumina să treacă.;0.25;print-files/mesaj-ancora.pdf
+mesaj-clopot;Scrisoarea cu clopot;Ursul;1;190;208;hârtie offset 80 g/m² (translucidă la lumină);4+0, bleed 3 mm;ghilotină;1 big;Obligatoriu hârtie subțire, 80 g/m². Cartonul nu lasă lumina să treacă.;0.25;print-files/mesaj-clopot.pdf
+nucleu;Nucleul (9 bucăți);Iepurele;1;150;150;carton 1,5 mm caserat;4+0, bleed 3 mm;ștanță, 9 bucăți;nu;9 bucăți pătrate de 50 mm. Se amestecă înainte de sigilare.;2;print-files/nucleu.pdf
+nota-nucleu;Ce a fost de la început;Iepurele;1;100;138;carton mat 300 g/m²;4+0, bleed 3 mm;ghilotină;nu;;0.25;print-files/nota-nucleu.pdf
+samanta;Sămânța de hârtie;Iepurele;1;70;100;carton mat 300 g/m²;4+0, bleed 3 mm;ghilotină;nu;;0.25;print-files/samanta.pdf
+certificat;Certificatul Gardienilor;Iepurele;1;190;277;carton mat 250 g/m²;4+0, bleed 3 mm;ghilotină;1 big;Suvenir. Se pliază cu fața înăuntru și se închide cu o etichetă rotundă, ca să nu dezvăluie finalul.;0.25;print-files/certificat.pdf
+eticheta-bufnita;Eticheta Bufnița;etichete;1;90;128;autocolant mat 90 g/m²;4+0, bleed 3 mm;ghilotină;nu;Se lipește centrat pe fața plicului B5.;0.3;print-files/eticheta-bufnita.pdf
+eticheta-vulpea;Eticheta Vulpea;etichete;1;90;128;autocolant mat 90 g/m²;4+0, bleed 3 mm;ghilotină;nu;Se lipește centrat pe fața plicului B5.;0.3;print-files/eticheta-vulpea.pdf
+eticheta-ariciul;Eticheta Ariciul;etichete;1;90;128;autocolant mat 90 g/m²;4+0, bleed 3 mm;ghilotină;nu;Se lipește centrat pe fața plicului B5.;0.3;print-files/eticheta-ariciul.pdf
+eticheta-cerbul;Eticheta Cerbul;etichete;1;90;128;autocolant mat 90 g/m²;4+0, bleed 3 mm;ghilotină;nu;Se lipește centrat pe fața plicului B5.;0.3;print-files/eticheta-cerbul.pdf
+eticheta-pisica;Eticheta Pisica;etichete;1;90;128;autocolant mat 90 g/m²;4+0, bleed 3 mm;ghilotină;nu;Se lipește centrat pe fața plicului B5.;0.3;print-files/eticheta-pisica.pdf
+eticheta-broasca;Eticheta Broasca;etichete;1;90;128;autocolant mat 90 g/m²;4+0, bleed 3 mm;ghilotină;nu;Se lipește centrat pe fața plicului B5.;0.3;print-files/eticheta-broasca.pdf
+eticheta-liliacul;Eticheta Liliacul;etichete;1;90;128;autocolant mat 90 g/m²;4+0, bleed 3 mm;ghilotină;nu;Se lipește centrat pe fața plicului B5.;0.3;print-files/eticheta-liliacul.pdf
+eticheta-ursul;Eticheta Ursul;etichete;1;90;128;autocolant mat 90 g/m²;4+0, bleed 3 mm;ghilotină;nu;Se lipește centrat pe fața plicului B5.;0.3;print-files/eticheta-ursul.pdf
+eticheta-iepurele;Eticheta Iepurele;etichete;1;90;128;autocolant mat 90 g/m²;4+0, bleed 3 mm;ghilotină;nu;Se lipește centrat pe fața plicului B5.;0.3;print-files/eticheta-iepurele.pdf
+sigiliu-plic;Sigiliul Ordinului;etichete;13;38;38;autocolant Ø 38 mm;4+0, bleed 3 mm;ștanță rotundă;nu;9 pentru clapele plicurilor, 3 pentru sigiliile MATERIE, MEMORIE și REFLEXIE, 1 pentru certificat.;3.9;print-files/sigiliu-plic.pdf
+cutie-capac;Cutia: capac;ambalaj;1;372;302;hârtie cretată mată 157 g/m², laminată, caserată pe mucava 1,5 mm;4+0, bleed 3 mm;ștanță cutie;biguri cutie;Concept de cutie telescopică. Ștanța finală se confirmă cu producătorul cutiei.;0.25;print-files/cutie-capac.pdf
+cutie-fund;Cutia: fund;ambalaj;1;376;306;hârtie cretată mată 157 g/m², laminată, caserată pe mucava 1,5 mm;4+0, bleed 3 mm;ștanță cutie;biguri cutie;Concept de cutie telescopică. Ștanța finală se confirmă cu producătorul cutiei.;0.25;print-files/cutie-fund.pdf
+plic-b5;Plic B5, kraft sau albastru închis, clapă dreaptă;cutie;9;176;250;120 g/m²;fără;cumpărat;nu;Se lipește eticheta pe față și sigiliul pe clapă.;4.5;
+mucava;Mucava pentru capac și fund;ambalaj;2;262;192;1,5 mm;fără;ștanță;nu;Cutie telescopică, exterior 262 × 192 × 42 mm;0;
+cutie-transport;Cutie de transport din carton ondulat;expediere;1;280;210;CO3 micro-val, înălțime 60 mm;fără;cumpărat;nu;"Intră în dulap de colete mic; se verifică la curier.";1;

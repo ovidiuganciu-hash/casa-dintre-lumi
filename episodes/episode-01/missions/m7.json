@@ -1,0 +1,16 @@
+{
+  "id": "m7", "act": 3, "title": "Scara care se strânge", "envelope": "liliacul", "requires": ["m4", "m5"],
+  "intro": "m7", "outro": "m7-out", "grants": ["copac"],
+  "sound": { "id": "batai", "label": "Ascultați bătăile scării", "pattern": [2, 5, 9], "transcript": "Trei grupuri de bătăi, cu pauze lungi între ele: două bătăi, apoi cinci bătăi, apoi nouă bătăi." },
+  "stages": [{
+    "id": "scara",
+    "prompt": "Ce ascundea scara între trepte?",
+    "answer": { "type": "text", "accept": ["tei", "un tei", "teiul"] },
+    "feedback": { "default": "Scara nu e strânsă bine. Dacă literele par rupte, desfaceți pliurile și mai numărați o dată bătăile." },
+    "hints": [
+      "Bătăile vin în trei grupuri. Numărați-le separat și uitați-vă la numerele de pe marginea scării.",
+      "Grupurile sunt 2, 5 și 9. Treapta cu acel număr se pliază în spatele celei de deasupra, iar vecina de dedesubt se pliază odată cu ea. Pe rând dispar 2 cu 3, 5 cu 6 și 9 cu 10.",
+      "Rămân la vedere treptele 1, 4, 7, 8 și 11. Împreună scriu TEI."
+    ]
+  }]
+}

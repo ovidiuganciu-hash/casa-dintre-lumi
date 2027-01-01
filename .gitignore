@@ -1,0 +1,10 @@
+node_modules/
+dist/
+dist-standalone/
+__pycache__/
+frontend/test-results/
+playwright-report/
+*.tsbuildinfo
+physical-product/html/
+release/archives/
+.pytest_cache/
