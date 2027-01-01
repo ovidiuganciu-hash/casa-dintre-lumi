@@ -1,0 +1,15 @@
+{
+  "id": "m5", "act": 2, "title": "Podul dintre lumi", "envelope": "pisica", "requires": ["m3"],
+  "intro": "m5", "outro": "m5-out", "grants": [],
+  "stages": [{
+    "id": "pod",
+    "prompt": "Unde duce podul?",
+    "answer": { "type": "text", "accept": ["acasă", "acasa"] },
+    "feedback": { "default": "Podul încă se clatină. Verificați că nu rămâne niciun gol între piese, apoi îndepărtați-vă un pas și priviți pietrele închise la culoare." },
+    "hints": [
+      "Începeți cu marginile drepte. Cerul și stelele sunt sus, apa e jos.",
+      "După ce podul e întreg, uitați-vă numai la pietrele închise din zid. De aproape sunt pete, de departe sunt litere.",
+      "Pietrele închise scriu ACASĂ."
+    ]
+  }]
+}

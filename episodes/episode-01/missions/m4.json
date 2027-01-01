@@ -1,0 +1,31 @@
+{
+  "id": "m4", "act": 2, "title": "Amintirea furată", "envelope": "cerbul", "requires": ["m3"],
+  "intro": "m4", "outro": "m4-out", "grants": ["imagini", "memorie"],
+  "stages": [{
+    "id": "straine",
+    "prompt": "Ce lucru a fost schimbat în fiecare imagine, deși timpul nu avea voie să-l atingă?",
+    "answer": { "type": "choices", "slots": ["Dimineața", "La prânz", "Seara"], "value": ["tablou", "covor", "ceainic"], "options": [
+      { "id": "ceas", "label": "Ceasul" }, { "id": "tablou", "label": "Tabloul" }, { "id": "floare", "label": "Floarea" },
+      { "id": "covor", "label": "Covorul" }, { "id": "lumanare", "label": "Lumânarea" }, { "id": "ceainic", "label": "Ceainicul" },
+      { "id": "pisica", "label": "Pisica" }, { "id": "perdele", "label": "Perdelele" } ] },
+    "feedback": { "default": "Cel puțin o alegere nu se potrivește. Două imagini spun la fel, a treia minte. Iar ceara, florile și pisicile au voie să se schimbe singure." },
+    "hints": [
+      "Într-o zi, multe se schimbă singure: lumina, ceasul, lumânarea, floarea, pisica. Căutați lucruri pictate sau țesute.",
+      "În fiecare imagine e un singur lucru străin. Uitați-vă la tablou, la covor și la ceainic și comparați-le în toate trei.",
+      "Dimineața: TABLOUL. La prânz: COVORUL. Seara: CEAINICUL."
+    ]
+  }, {
+    "id": "urma",
+    "prompt": "Mâna care a schimbat cele trei lucruri a lăsat de fiecare dată același semn. Care?",
+    "answer": { "type": "choice", "value": "frunza", "options": [
+      { "id": "luna", "label": "Lună", "glyph": "luna" }, { "id": "stea", "label": "Stea", "glyph": "stea" },
+      { "id": "frunza", "label": "Frunză", "glyph": "frunza" }, { "id": "val", "label": "Val", "glyph": "val" },
+      { "id": "ochi", "label": "Ochi", "glyph": "ochi" }, { "id": "pasare", "label": "Pasăre", "glyph": "pasare" } ] },
+    "feedback": { "default": "Semnul acesta era acolo dinainte. Ce a apărut nou pe tablou, pe covor și pe ceainic?" },
+    "hints": [
+      "Priviți de aproape vela bărcii, mijlocul covorului și burta ceainicului, numai în imaginile schimbate.",
+      "Semnul are nervuri și cade toamna.",
+      "Este o FRUNZĂ. Aceleași frunze care au fost șterse de pe geam."
+    ]
+  }]
+}

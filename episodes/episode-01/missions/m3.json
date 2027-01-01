@@ -1,0 +1,18 @@
+{
+  "id": "m3", "act": 1, "title": "Coridorul ecoului", "envelope": "ariciul", "requires": ["m2"],
+  "intro": "m3", "outro": "m3-out", "grants": [],
+  "stages": [{
+    "id": "cuvant",
+    "prompt": "Ce cuvânt lasă în urmă pașii repetați?",
+    "answer": { "type": "text", "accept": ["prag", "pragul"] },
+    "feedback": {
+      "default": "Coridorul nu recunoaște cuvântul. Verificați dacă ați ajuns la ușă. Dacă v-ați oprit în alt loc, un pas s-a pierdut.",
+      "near": { "epdrooag": "Ați notat toate literele. Păstrați doar literele pe care calcă pasul repetat." }
+    },
+    "hints": [
+      "Dicționarul e rupt, dar din locul de plecare un singur drum e deschis. Așa aflați ce înseamnă primul semn.",
+      "Steaua urcă, norul coboară, soarele merge la dreapta, luna la stânga. Când ajungeți pe un melc, mai faceți o dată ultimul pas și notați litera pe care ați ajuns.",
+      "Sus, sus (melc: încă o dată sus, P), dreapta, sus (melc: sus, R), dreapta, dreapta, dreapta (melc: dreapta, A), jos (melc: jos, G), stânga, la ușă. Cuvântul este PRAG."
+    ]
+  }]
+}

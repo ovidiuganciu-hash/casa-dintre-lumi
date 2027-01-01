@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "id": "episode-01",
+  "series": "Casa dintre lumi",
+  "title": "Fereastra dispărută",
+  "version": "3.0.0",
+  "language": "ro",
+  "players": { "recommended": 3, "childAge": "8–10" },
+  "timers": [
+    { "id": "relaxat", "label": "Fără grabă", "minutes": null, "note": "Casa așteaptă cât e nevoie." },
+    { "id": "provocare", "label": "60 de minute", "minutes": 60, "note": "Pentru familii care au mai evadat." },
+    { "id": "standard", "label": "90 de minute", "minutes": 90, "note": "Ritmul recomandat." },
+    { "id": "extins", "label": "120 de minute", "minutes": 120, "note": "Cu timp de mirat și de discutat." }
+  ],
+  "acts": [
+    { "id": 1, "title": "Casa care ține minte" },
+    { "id": 2, "title": "Două amintiri deodată" },
+    { "id": 3, "title": "Vocea din camera goală" },
+    { "id": 4, "title": "Fereastra" }
+  ],
+  "envelopes": {
+    "bufnita":  { "name": "Bufnița",  "seal": "418" },
+    "vulpea":   { "name": "Vulpea",   "seal": "275" },
+    "ariciul":  { "name": "Ariciul",  "seal": "639" },
+    "cerbul":   { "name": "Cerbul",   "seal": "152" },
+    "pisica":   { "name": "Pisica",   "seal": "864" },
+    "broasca":  { "name": "Broasca",  "seal": "397" },
+    "liliacul": { "name": "Liliacul", "seal": "723" },
+    "ursul":    { "name": "Ursul",    "seal": "581" },
+    "iepurele": { "name": "Iepurele", "seal": "946" }
+  },
+  "artifacts": {
+    "scrisoare": { "name": "Scrisoarea Nerei", "glyph": "pana", "note": "Prima scrisoare. Nera v-a rugat să o păstrați." },
+    "rama":      { "name": "Rama ferestrei", "glyph": "ochi", "note": "O ramă cu trei deschideri. Nu se potrivește nicăieri. Încă." },
+    "materie":   { "name": "MATERIE", "glyph": "materie", "note": "Primul sigiliu. Țineți minte ce are înăuntru." },
+    "memorie":   { "name": "MEMORIE", "glyph": "memorie", "note": "Sigiliul amintirilor nefurate." },
+    "reflexie":  { "name": "REFLEXIE", "glyph": "reflexie", "note": "Sigiliul oglinzilor." },
+    "imagini":   { "name": "Trei imagini ale camerei", "glyph": "luna", "note": "Dimineața, prânzul și seara. Păstrați-le la îndemână." },
+    "copac":     { "name": "Numele copacului", "glyph": "frunza", "note": "Copacul de la fereastră este un tei." },
+    "marturisire": { "name": "Mărturisirea Ecoului", "glyph": "ecou", "note": "Trei foi care spun adevărul numai împreună." }
+  },
+  "startArtifacts": ["scrisoare"],
+  "missions": ["m1", "m2", "m3", "m4", "m5", "m6", "m7", "m8", "m9"],
+  "optional": {
+    "id": "nume",
+    "after": "m9",
+    "title": "A patra latură",
+    "prompt": "Rama are patru laturi, iar voi ați folosit trei. Dacă sunteți curioși, mai întoarceți-o o dată. Ce vă cere camera?",
+    "answer": { "type": "text", "accept": ["dați-mi un nume", "un nume", "nume", "dă-mi un nume"] },
+    "feedback": { "default": "Îndreptați ochiul ramei spre singura latură pe care nu ați încercat-o și citiți de sus în jos." },
+    "hints": [
+      "Uitați-vă la cele patru semne din capacul cutiei. Un semn nu apare pe niciun sigiliu.",
+      "Îndreptați ochiul ramei spre cercul gol, apoi întoarceți totul până când ochiul ajunge sus.",
+      "În cele trei deschideri scrie DAȚI-MI, UN, NUME."
+    ],
+    "input": { "label": "Ce nume îi dați Ecoului?", "maxLength": 20 }
+  },
+  "endings": [
+    { "id": "acasa", "title": "Camera de acasă", "requires": ["m9"] },
+    { "id": "drum", "title": "Fereastra deschisă", "requires": ["m9"] }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "m8", "act": 3, "title": "Vizitatorul fals", "envelope": "ursul", "requires": ["m6", "m7"],
+  "intro": "m8", "outro": "m8-out", "grants": ["marturisire"],
+  "sound": { "id": "semnaturi", "label": "Ascultați cele două semnale", "transcript": "Primul semnal: două bătăi puternice și una mai slabă. Al doilea semnal: trei bătăi la fel de puternice, iar ultima se aude încă o dată, ca un ecou." },
+  "stages": [{
+    "id": "adevarata",
+    "prompt": "Ce sigiliu poartă scrisoarea scrisă cu adevărat de Nera?",
+    "midline": "m8-mid",
+    "answer": { "type": "choice", "value": "felinar", "options": [
+      { "id": "ancora", "label": "Ancora", "glyph": "ancora" }, { "id": "clopot", "label": "Clopotul", "glyph": "clopot" },
+      { "id": "felinar", "label": "Felinarul", "glyph": "felinar" }, { "id": "pana", "label": "Pana", "glyph": "pana" } ] },
+    "feedback": {
+      "default": "Nera ar fi scris altfel. Puneți prima scrisoare lângă aceasta.",
+      "near": { "ancora": "Scrisoarea cu ancora pare caldă. Dar Nera ar fi lăsat o singură persoană să hotărască?", "clopot": "Uitați-vă bine la urmele de degete de sub semnătură. Sunt la fel ca în prima scrisoare?", "pana": "Scrisoarea cu pana vorbește despre un copac. Este copacul pe care l-ați găsit între trepte?" }
+    },
+    "hints": [
+      "Aveți nevoie de prima scrisoare a Nerei și de numele copacului. Verificați pe rând semnătura, copacul și promisiunea.",
+      "Semnătura adevărată are două urme mari și una mică. Copacul e un tei. Nera cere acordul tuturor celor trei.",
+      "Clopotul are trei urme egale, pana vorbește despre castan, ancora lasă o singură persoană să aleagă. Scrisoarea adevărată poartă FELINARUL."
+    ]
+  }, {
+    "id": "marturisire",
+    "prompt": "Ce mărturisesc împreună cele trei scrisori false?",
+    "answer": { "type": "text", "accept": ["sunt camera", "eu sunt camera", "camera", "sunt o cameră"] },
+    "feedback": { "default": "Încă nu se înțelege. Lăsați deoparte scrisoarea adevărată. Suprapuneți numai cele trei false, cu cele patru cerculețe unul peste altul, cu lumina în spatele lor." },
+    "hints": [
+      "Toate scrisorile au jos un oblon cu pătrățele închise. Niciunul nu spune nimic singur. Ce s-ar vedea dacă lumina ar trece prin trei obloane deodată?",
+      "Puneți ancora, clopotul și pana una peste alta, cu scrisul spre voi, până când cerculețele din colțuri se potrivesc. Fiecare ține câte o margine. Ridicați-le în fața unei lămpi sau a unei ferestre și priviți literele închise la culoare.",
+      "Obloanele suprapuse scriu SUNT CAMERA."
+    ]
+  }]
+}

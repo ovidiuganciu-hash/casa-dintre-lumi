@@ -1,0 +1,1 @@
+{ "name": "Casa dintre lumi", "short_name": "Casa", "lang": "ro", "start_url": "./", "display": "standalone", "background_color": "#14233d", "theme_color": "#14233d", "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }] }

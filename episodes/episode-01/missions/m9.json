@@ -1,0 +1,32 @@
+{
+  "id": "m9", "act": 4, "title": "Nucleul de hârtie", "envelope": "iepurele", "requires": ["m8"],
+  "intro": "m9", "outro": "m9-out", "grants": [],
+  "stages": [{
+    "id": "asamblare",
+    "prompt": "Refaceți fereastra. Ce a lăsat cineva pe pervaz?",
+    "midline": "m9-mid",
+    "answer": { "type": "choice", "value": "cheie", "options": [
+      { "id": "cana", "label": "O cană", "glyph": "cana" }, { "id": "carte", "label": "O carte", "glyph": "carte" },
+      { "id": "pana", "label": "O pană", "glyph": "pana" }, { "id": "cheie", "label": "O cheie", "glyph": "cheie" },
+      { "id": "lingura", "label": "O lingură", "glyph": "lingura" }, { "id": "fruct", "label": "Un fruct", "glyph": "fruct" } ] },
+    "feedback": { "default": "Pervazul nu arată așa. Verificați rândul de jos al ferestrei." },
+    "hints": [
+      "Cele nouă bucăți au nevoie de un loc în care să stea. Ați ridicat acel loc când ați deschis cutia.",
+      "Locul este pătratul gol din capacul cutiei. Cuvintele stau în toate direcțiile și nu ajută la așezare: urmați rama de lemn, tulpina și ramurile.",
+      "Rândul de sus are arcada, rândul de jos are pervazul, iar trunchiul trece prin mijloc. Pe pervaz este o CHEIE."
+    ]
+  }, {
+    "id": "nera",
+    "prompt": "Cine este Nera?",
+    "answer": { "type": "text", "accept": ["casa", "sunt casa", "este casa", "e casa", "nera este casa", "nera e casa", "o casă", "casa însăși"] },
+    "feedback": {
+      "default": "Nera tace și așteaptă. Răspunsul l-a scris ea însăși, cu litere mari, încă din prima seară.",
+      "near": { "camera": "Camera este Ecoul. Dar Nera?", "ecoul": "Ecoul și-a spus deja numele. Cine e Nera?" }
+    },
+    "hints": [
+      "Puneți peste fereastra refăcută rama pe care o aveți din primul plic. Fiecare sigiliu arată spre ce semn din capac trebuie îndreptat ochiul ramei și al câtelea este la rând.",
+      "Citiți câte trei cuvinte, de sus în jos, cu ochiul ramei în sus: întâi clepsidra, apoi picătura, apoi muntele. Mesajul vă trimite la prima scrisoare.",
+      "Mesajul este: CITIȚI LITERELE MARI CARE ÎNCEP RÂNDURILE PRIMEI MELE SCRISORI. Literele mari împodobite din prima scrisoare, de sus în jos, scriu SUNT CASA. Nera este CASA."
+    ]
+  }]
+}

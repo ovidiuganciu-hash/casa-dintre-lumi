@@ -1,0 +1,86 @@
+{
+  "id": "m6",
+  "act": 3,
+  "title": "Camera obiectelor mute",
+  "envelope": "broasca",
+  "requires": [
+    "m4",
+    "m5"
+  ],
+  "intro": "m6",
+  "outro": "m6-out",
+  "grants": [
+    "reflexie"
+  ],
+  "sound": {
+    "id": "ploaie",
+    "label": "Ascultați camera care lipsește",
+    "transcript": "Plouă pe un acoperiș. Printre picături, un ceas bate rar, de patru ori."
+  },
+  "stages": [
+    {
+      "id": "nume",
+      "prompt": "Redați celor trei obiecte numele.",
+      "answer": {
+        "type": "texts",
+        "fields": [
+          {
+            "label": "Primul obiect",
+            "accept": [
+              "oglindă",
+              "oglinda",
+              "o oglindă"
+            ]
+          },
+          {
+            "label": "Al doilea obiect",
+            "accept": [
+              "pernă",
+              "perna",
+              "o pernă"
+            ]
+          },
+          {
+            "label": "Al treilea obiect",
+            "accept": [
+              "ceas",
+              "ceasul",
+              "un ceas"
+            ]
+          }
+        ]
+      },
+      "feedback": {
+        "default": "Nu toate s-au trezit. Citiți ghicitorile cu voce tare și uitați-vă prin casă. Toate trei sunt pe aproape."
+      },
+      "hints": [
+        "Primul vă arată mereu pe voi. Al doilea vă așteaptă seara. Al treilea aleargă în cerc.",
+        "Primul e din sticlă, al doilea e moale, al treilea are limbi, dar nu vorbește.",
+        "OGLINDĂ, PERNĂ, CEAS."
+      ]
+    },
+    {
+      "id": "privire",
+      "prompt": "Ce două cuvinte vă arată obiectele, împreună?",
+      "answer": {
+        "type": "text",
+        "accept": [
+          "doi ochi"
+        ]
+      },
+      "feedback": {
+        "default": "Nu sunt cuvintele potrivite. Perna știe ora, ceasul știe ordinea, iar oglinda știe restul.",
+        "near": {
+          "ochi doi": "Cuvintele sunt bune. Brațul lung vorbește primul.",
+          "ochi": "Ați găsit unul. Unde arată brațul lung?",
+          "doi": "Ați găsit unul. Unde arată brațul scurt?"
+        }
+      },
+      "hints": [
+        "Ce poate completa o jumătate de cuvânt? Aduceți o oglindă adevărată sau folosiți un telefon cu ecranul stins. Iar perna despre care e vorba e în camera pierdută.",
+        "Lipiți oglinda de marginea de jos a fâșiei, ca literele să se întregească. Pe perna din cele trei imagini sunt patru luni: e ora patru fix. Brațul lung arată 12, cel scurt arată 4.",
+        "La 12 scrie DOI, la 4 scrie OCHI. Răspuns: DOI OCHI."
+      ]
+    }
+  ]
+}

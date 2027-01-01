@@ -1,0 +1,23 @@
+{
+  "id": "m1", "act": 1, "title": "Poarta fără adresă", "envelope": "bufnita", "requires": [],
+  "intro": "m1", "outro": "m1-out", "grants": ["rama"],
+  "stages": [{
+    "id": "fereastra",
+    "prompt": "Ce semn purta fereastra care a dispărut?",
+    "answer": { "type": "choice", "value": "spirala", "options": [
+      { "id": "pana", "label": "Pană", "glyph": "pana" }, { "id": "clopot", "label": "Clopot", "glyph": "clopot" },
+      { "id": "luna", "label": "Lună", "glyph": "luna" }, { "id": "spirala", "label": "Spirală", "glyph": "spirala" },
+      { "id": "nor", "label": "Nor", "glyph": "nor" }, { "id": "val", "label": "Val", "glyph": "val" },
+      { "id": "peste", "label": "Pește", "glyph": "peste" }, { "id": "coroana", "label": "Coroană", "glyph": "coroana" },
+      { "id": "felinar", "label": "Felinar", "glyph": "felinar" } ] },
+    "feedback": {
+      "default": "Fereastra aceasta se vede și în zid. Căutați una pe care și-o amintește numai apa.",
+      "near": { "pana": "Apa a visat-o și pe aceasta. Citiți însă ce e gravat pe ramă: lângă ea e întuneric.", "coroana": "Bine văzut: în zid lipsește. Dar una dintre vecinele ei e stinsă. Ce spune rama?" }
+    },
+    "hints": [
+      "Comparați casa cu imaginea ei din lac, fereastră cu fereastră. Apa arată rândurile de la coadă la cap.",
+      "Trei ferestre se văd numai în apă. Cuvintele gravate pe ramă spun care dintre ele este cea adevărată: fără perdele, între două lumini.",
+      "Ferestrele visate de apă sunt Pana, Spirala și Coroana. Numai Spirala are lumină și în stânga, și în dreapta. Răspuns: SPIRALĂ."
+    ]
+  }]
+}
